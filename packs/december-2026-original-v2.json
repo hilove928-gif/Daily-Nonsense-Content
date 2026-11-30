@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 2,
+  "contentVersion": 2026120102,
+  "updatedAt": "2026-12-01",
+  "quotes": [
+    {
+      "id": "dn-original-2026-12-01-v1",
+      "text": "螢幕亮度已經拉滿，今天的工作熱情還停在省電模式。",
+      "category": "LOGIC",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-06",
+      "dates": [
+        "2026-12-01"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-02-v1",
+      "text": "鬧鐘每天準時驗收我的意志力，至今沒有開過合格單。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-02",
+      "dates": [
+        "2026-12-02"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-03-v1",
+      "text": "錢包提議分居：它負責留在家，我負責不要經過飲料店。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-03",
+      "dates": [
+        "2026-12-03"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-04-v1",
+      "text": "星期五的電梯只是往下，心情卻一路升到頂樓。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-07",
+      "dates": [
+        "2026-12-04"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-05-v1",
+      "text": "床和沙發輪流接待我，今天的交通費是兩次翻身。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-05",
+      "dates": [
+        "2026-12-05"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-06-v1",
+      "text": "星期天的行程表很乾淨，唯一待辦是別提前打開星期一。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-01",
+      "dates": [
+        "2026-12-06"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-07-v1",
+      "text": "AI替我把待辦排得很漂亮，星期一的我負責假裝看不見。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-04",
+      "dates": [
+        "2026-12-07"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-08-v1",
+      "text": "宵夜沒有進我的月度計畫，卻每晚準時來開進度會。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-08",
+      "dates": [
+        "2026-12-08"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-09-v1",
+      "text": "壓力正在排隊進場，我先讓便當拿了優先通行證。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-09",
+      "dates": [
+        "2026-12-09"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-10-v1",
+      "text": "改善報告少了一項：希望薪資也能從觀察組轉進實驗組。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-10",
+      "dates": [
+        "2026-12-10"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-11-v1",
+      "text": "會議邀請有自動接受，我的靈魂只有手動上線。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-11",
+      "dates": [
+        "2026-12-11"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-12-v1",
+      "text": "雙十二購物車正在清倉，清掉的是我下個月的底氣。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-12",
+      "dates": [
+        "2026-12-12"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-13-v1",
+      "text": "吃到飽的計時器一啟動，我立刻展現平日少見的執行力。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-14-v1",
+      "text": "冰箱門一開就有光，比我的職涯規劃還早給出方向。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-14",
+      "dates": [
+        "2026-12-14"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-15-v1",
+      "text": "購物車裡的東西都很懂我，只有銀行餘額堅持保持距離。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-15",
+      "dates": [
+        "2026-12-15"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-16-v1",
+      "text": "今晚把煩惱交給枕頭，明早它若沒處理好，我就再躺一下。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-16",
+      "dates": [
+        "2026-12-16"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-17-v1",
+      "text": "下班路線沒有最佳化，因為途中的雞排攤是必要節點。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-17",
+      "dates": [
+        "2026-12-17"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-18-v1",
+      "text": "研究AI功能研究到午餐，我決定先讓自己完成一次能量更新。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-18",
+      "dates": [
+        "2026-12-18"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-19-v1",
+      "text": "奶茶說今天可以調整甜度，我說生活那邊已經沒有調整空間。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-19",
+      "dates": [
+        "2026-12-19"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-20-v1",
+      "text": "今天把別人的期待先靜音，讓電鍋的完成提示取得發言權。",
+      "category": "LOGIC",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-20",
+      "dates": [
+        "2026-12-20"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-21-v1",
+      "text": "薪水還沒到，笑容先試營運；正式上線日期請洽銀行。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-21",
+      "dates": [
+        "2026-12-21"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-22-v1",
+      "text": "晚餐選擇困難不是沒主見，是每個便當都提交了有力的提案。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-22",
+      "dates": [
+        "2026-12-22"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-23-v1",
+      "text": "異常報告追到最後一頁，發現最需要改善的是我的午餐時間。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-23",
+      "dates": [
+        "2026-12-23"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-24-v1",
+      "text": "平安夜把願望放進襪子，先確認裡面沒有昨天的發票。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-24",
+      "dates": [
+        "2026-12-24"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-25-v1",
+      "text": "聖誕老人若走公司流程，請把加薪禮物寄成免簽核的急件。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-25",
+      "dates": [
+        "2026-12-25"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-26-v1",
+      "text": "火鍋裡的菜負責營養，肉片負責說服我今天值得出門。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-26",
+      "dates": [
+        "2026-12-26"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-27-v1",
+      "text": "週日把腦袋切到勿擾，連自己突然冒出的上進心也先攔截。",
+      "category": "LOGIC",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-27",
+      "dates": [
+        "2026-12-27"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-28-v1",
+      "text": "工作零缺陷還在推進，月底零餘額倒是每次都準時達標。",
+      "category": "WORK_QA_AI",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-28",
+      "dates": [
+        "2026-12-28"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-29-v1",
+      "text": "點餐時的加購很有禮貌，每次都先問過我脆弱的決心。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-29",
+      "dates": [
+        "2026-12-29"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-30-v1",
+      "text": "年底的存款計畫沒有消失，只是暫時寄放在明年的第一頁。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-30",
+      "dates": [
+        "2026-12-30"
+      ],
+      "festivals": [],
+      "situations": []
+    },
+    {
+      "id": "dn-original-2026-12-31-v1",
+      "text": "今年的待辦打包交接給明年，箱子上註明：請勿誤認為已完成。",
+      "category": "LIFE",
+      "theme": "MILK_TEA",
+      "artworkId": "ill-2026-12-31",
+      "dates": [
+        "2026-12-31"
+      ],
+      "festivals": [],
+      "situations": []
+    }
+  ],
+  "artworks": [
+    {
+      "id": "ill-2026-12-01",
+      "path": "images/initial/2026-12-01.png",
+      "sha256": "05e87fd6acb8ddee8fb477159156850839bf2cc9ca0afb04d9a14a2282e85dbc",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-01・生活・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-02",
+      "path": "images/initial/2026-12-02.png",
+      "sha256": "f289af72f7a092e27e673e6346fbefe69ad0bfb3ce85ee3935824b30b778ba44",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-02・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-03",
+      "path": "images/initial/2026-12-03.png",
+      "sha256": "84191b0e03069d3e045a94486b6da72f85150469effd3d7d6fe636c5e93c7980",
+      "character": "DUMPLING_CHICK",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-03・金錢・包子與小黃雞"
+    },
+    {
+      "id": "ill-2026-12-04",
+      "path": "images/initial/2026-12-04.png",
+      "sha256": "d45140046d02a0fb6742eedc2fc3e2bcac21f254e805d2b47bfd3ab801636b97",
+      "character": "PERSONAL_AI",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-04・AI・個人Q版＋AI機器人"
+    },
+    {
+      "id": "ill-2026-12-05",
+      "path": "images/initial/2026-12-05.png",
+      "sha256": "18359d6e1943830bcfcfbc4d38eff4e75c9fba24cfcd89680ccfad30bc1365b4",
+      "character": "PERSONAL_AI",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-05・生活・個人Q版＋AI機器人"
+    },
+    {
+      "id": "ill-2026-12-06",
+      "path": "images/initial/2026-12-06.png",
+      "sha256": "55a80238a70688ed6d24e02aaddf4ffb77c29397cf32dffdfed00e741bd74423",
+      "character": "ANIMALS",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-06・反雞湯・可愛動物"
+    },
+    {
+      "id": "ill-2026-12-07",
+      "path": "images/initial/2026-12-07.png",
+      "sha256": "d6a298f5b7e8b5829b64349b6d6b71db4538fcc5ba532b576a0b33b2f8a86d5c",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-07・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-08",
+      "path": "images/initial/2026-12-08.png",
+      "sha256": "c554e29b925caa38a263820a6ddca35b51ea1a1899e0e7e601af901c3491bca4",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-08・生活・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-09",
+      "path": "images/initial/2026-12-09.png",
+      "sha256": "6b076962c31b9efa23845994046faa253ad28ce3f3440172238a24b5bf6b9a63",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-09・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-10",
+      "path": "images/initial/2026-12-10.png",
+      "sha256": "1c599519dce501fdc6926606f75f55deb571f873746172bb9a669db2d9141b9c",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-10・品質・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-11",
+      "path": "images/initial/2026-12-11.png",
+      "sha256": "8ca6a49f6801fd4128c881160f5395d0ecc8860f6274f8ffd85a891c29dce616",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-11・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-12",
+      "path": "images/initial/2026-12-12.png",
+      "sha256": "1b4c21ea668f0d2436022c8bbaf711c1bfc1d60b67bb948111de7ff2ca5622ba",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-12・金錢・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-13",
+      "path": "images/initial/2026-12-13.png",
+      "sha256": "a9da387ab36ceab0cbdd1ea0408d059780ad8a60e6e31e2dce2552df430fa1ab",
+      "character": "DUMPLING_CHICK",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-13・生活・包子與小黃雞"
+    },
+    {
+      "id": "ill-2026-12-14",
+      "path": "images/initial/2026-12-14.png",
+      "sha256": "6c19672a8d441797f1c88f12e5c5c462133ace891ea2ad6ff0d430cc99d0bb6a",
+      "character": "DUMPLING_CHICK",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-14・職場・包子與小黃雞"
+    },
+    {
+      "id": "ill-2026-12-15",
+      "path": "images/initial/2026-12-15.png",
+      "sha256": "f876b872f4d5a381150fe2da5e8763f25ec86c45500d84cecf6149d03cdf69f2",
+      "character": "PERSONAL_AI",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-15・金錢・個人Q版＋AI機器人"
+    },
+    {
+      "id": "ill-2026-12-16",
+      "path": "images/initial/2026-12-16.png",
+      "sha256": "be62bd97907baf0d6cff320b83af396d3df923e5bb880d994dfca54af9975938",
+      "character": "ANIMALS",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-16・生活・可愛動物"
+    },
+    {
+      "id": "ill-2026-12-17",
+      "path": "images/initial/2026-12-17.png",
+      "sha256": "90e5c0bc16734d32df6bf6aca74e4c245c455b72ae22ac651c9c1b30176cb7d2",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-17・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-18",
+      "path": "images/initial/2026-12-18.png",
+      "sha256": "2d0d854e9e6a80e76fcb137b3c4b00f5ca75ba58c833be9a21a49254b9d9f3c5",
+      "character": "PERSONAL_AI",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-18・AI・個人Q版＋AI機器人"
+    },
+    {
+      "id": "ill-2026-12-19",
+      "path": "images/initial/2026-12-19.png",
+      "sha256": "7e49d66ab1829463f0b0847d64b1c8a2644415c46bb2a4789188f4deb43cd1fe",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-19・生活・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-20",
+      "path": "images/initial/2026-12-20.png",
+      "sha256": "a50107f960b478a0167c6488ca4daf1bfe5e7002033078df489dce60aec57efa",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-20・反雞湯・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-21",
+      "path": "images/initial/2026-12-21.png",
+      "sha256": "193b3c1089530bcac701e9a101923ac4a2c39a56a6851dace878f6363bc1652a",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-21・職場・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-22",
+      "path": "images/initial/2026-12-22.png",
+      "sha256": "156cf22fdb5c6b0b4b5cf1b49a918693e1af363daf3a6caa06777abf36dec638",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-22・生活・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-23",
+      "path": "images/initial/2026-12-23.png",
+      "sha256": "17bc27c30c56e3282c2e55888e70b5db1f68a4ee328b3e2355c88115a5f23825",
+      "character": "DUMPLING_CHICK",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-23・品質・包子與小黃雞"
+    },
+    {
+      "id": "ill-2026-12-24",
+      "path": "images/initial/2026-12-24.png",
+      "sha256": "9c954b3cf55e605a7da16cc114b308723cb727c5530397764b9a4bf106d0a308",
+      "character": "FESTIVAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-24・節日・節日主題"
+    },
+    {
+      "id": "ill-2026-12-25",
+      "path": "images/initial/2026-12-25.png",
+      "sha256": "4a5d642dbc22f34a10dc5cd5417b2f8c98070f21d6a700a4eae4cec97f5c868e",
+      "character": "FESTIVAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-25・節日・節日主題"
+    },
+    {
+      "id": "ill-2026-12-26",
+      "path": "images/initial/2026-12-26.png",
+      "sha256": "41df8c88df3482f12c94c0caec46227f4bb70e9590db8a4b2d0944a4702c2b2a",
+      "character": "ANIMALS",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-26・生活・可愛動物"
+    },
+    {
+      "id": "ill-2026-12-27",
+      "path": "images/initial/2026-12-27.png",
+      "sha256": "ce18e21bc121ef05ce2138e84927cc083ea7e1aa5b1350b1a55bdabd2d730e21",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-27・反雞湯・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-28",
+      "path": "images/initial/2026-12-28.png",
+      "sha256": "c47932fdf138c006f08131950f9ae2ca73e58bf0f7a7cd394f67e52296943c4c",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-28・品質・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-29",
+      "path": "images/initial/2026-12-29.png",
+      "sha256": "7a8757e63aa4e82153ec8748f9d6704915f742644061c23dc36bd405982b9374",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-29・生活・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-30",
+      "path": "images/initial/2026-12-30.png",
+      "sha256": "5ab8824dcb8c4ff15e925315d5d2a4c174db232d9dfebc84638101c2a8ef0fe6",
+      "character": "PERSONAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-30・金錢・個人Q版"
+    },
+    {
+      "id": "ill-2026-12-31",
+      "path": "images/initial/2026-12-31.png",
+      "sha256": "fc4cbe10915895a871313da0a7142a7d3cf20d34505c39404757bdba7b1d50a7",
+      "character": "FESTIVAL",
+      "style": "COMIC",
+      "placeholder": false,
+      "alt": "2026-12-31・節日・節日主題"
+    }
+  ],
+  "calendars": []
+}

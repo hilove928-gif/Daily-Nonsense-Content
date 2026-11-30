@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "configVersion": 3,
+  "compact": {
+    "solarSp": 14.4,
+    "weekdaySp": 14.4,
+    "lunarSp": 13.2,
+    "eventSp": 10,
+    "quoteSp": 17,
+    "artRatio": 0.28,
+    "paddingDp": 6,
+    "gapDp": 3,
+    "background": "#FFF9EF",
+    "textColor": "#594333",
+    "holidayColor": "#B33B36",
+    "template": "rc04-date",
+    "barcodeWidth": 1,
+    "barcodeHeight": 1,
+    "barcodeInsetDp": 0
+  },
+  "full": {
+    "solarSp": 16.8,
+    "weekdaySp": 16.8,
+    "lunarSp": 11,
+    "eventSp": 10,
+    "quoteSp": 20,
+    "artRatio": 0.5,
+    "paddingDp": 6,
+    "gapDp": 3,
+    "background": "#FFF9EF",
+    "textColor": "#594333",
+    "holidayColor": "#B33B36",
+    "template": "rc04-date",
+    "barcodeWidth": 1,
+    "barcodeHeight": 1,
+    "barcodeInsetDp": 0
+  }
+}
