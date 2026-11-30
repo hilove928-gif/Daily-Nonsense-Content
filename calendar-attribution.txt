@@ -1,0 +1,13 @@
+Gregorian-Lunar calendar conversion data (2026-2027)
+Source: Hong Kong Observatory, Government of the Hong Kong Special Administrative Region; DATA.GOV.HK.
+The Government and Hong Kong Observatory own the intellectual property rights in the source data.
+Dataset: https://data.gov.hk/en-data/dataset/hk-hko-rss-gregorian-lunar-calendar-conversion-table
+Terms: https://data.gov.hk/en/terms-and-conditions
+Retrieved: 2026-11-28. Data normalized into lunar-hko.csv; no government endorsement is implied.
+Coverage: 2026-01-01 through 2027-12-31 inclusive. Other dates use Android ICU and may differ by platform version.
+This is lunar-date information, not Taiwan government holiday or personal work schedule information.
+
+Taiwan office calendar source: Directorate-General of Personnel Administration, Executive Yuan.
+https://www.dgpa.gov.tw/information?pid=12922&uid=137
+Government Open Data License v1: https://data.gov.tw/license
+No government endorsement is implied.

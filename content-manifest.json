@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "minimumAppVersion": 20001,
+  "contentVersion": 2026120101,
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-31",
+  "files": [
+    {
+      "path": "packs/december-2026-original-v1.json",
+      "size": 20663,
+      "sha256": "33ac40b0beca36f81c398041c4c66709eefbc42fdee53fa939400aac4a7faa53",
+      "role": "content"
+    }
+  ]
+}
